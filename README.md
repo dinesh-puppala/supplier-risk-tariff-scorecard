@@ -68,7 +68,7 @@ tools disagree with each other isn't trustworthy in front of a sourcing committe
 
 ## Coupa purchase-to-pay lifecycle (documented process flow)
 
-![PO lifecycle](diagrams/po_lifecycle_coupa.svg)
+![PO lifecycle](https://github.com/dinesh-puppala/supplier-risk-tariff-scorecard/blob/main/Supplier%20Risk%20%26%20Tariff-Impact%20Scorecard/po_lifecycle_coupa.svg)
 
 ## Assumptions & data notes
 
